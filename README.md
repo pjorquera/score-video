@@ -8,6 +8,10 @@ You export five files from your notation program, or write them yourself, and `s
 
 It runs on macOS, Windows and Linux.
 
+![The camera goes from the whole page to the celesta, and then to the woodwinds, as their notes light up](docs/example.gif)
+
+This is an excerpt of *Merry Morgue Waltz*. [Watch the complete video, with sound, on YouTube](https://youtu.be/go7VhIoYIj4).
+
 ## Requirements
 
 - [Python](https://www.python.org/downloads/) 3.11 or later
