@@ -1,5 +1,7 @@
 # score-video
 
+[![Tests](https://github.com/pjorquera/score-video/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/pjorquera/score-video/actions/workflows/tests.yml?query=branch%3Amain)
+
 Turn a music score into a video. The camera moves over the page and zooms in on the instruments you choose, the notes light up as they sound, in a colour for each family, and the rest of the score is dimmed.
 
 You export five files from your notation program, or write them yourself, and `score-video` does the rest on your own computer: it finds the bars and staves in the PDF, follows the tempo of the MIDI and renders the video with your audio.
